@@ -1,0 +1,38 @@
+India Pharma Daily | 2026-12-16
+Reference rates as of 2026-12-15 (updated 00:02 UTC), 1 USD ≈ ₹92.27 (three-source check: open.er-api 92.27 (2026-12-15 update); Frankfurter reference 92.00 (2026-12-15); currency-api 92.17 (2026-12-14))
+
+## Government Pharma Policy
+
+**【2026-12-10】CBIC Circular No. 56/2026-Customs: mandatory CAS number and IUPAC name for imports and exports of 47 dual-use chemicals listed under the Chemical Weapons Convention** — The Central Board of Indirect Taxes and Customs issued a circular on 10 December requiring, for the 47 dual-use chemicals in its annexure (including thionyl chloride, phosphorus oxychloride and phosphorus trichloride), mandatory declaration of the CAS number and IUPAC name in Bills of Entry and Shipping Bills filed on or after 10 January 2027; a self-undertaking on non-availability is no longer accepted, and the customs system must be updated by the same date.【Basis: Circular No. 56/2026-Customs, 2026-12-10】 — Source: [TaxGuru (full text of the circular)](https://taxguru.in/custom-duty/cbic-iupac-names-cas-numbers-mandatory-47-dual-chemicals.html)
+
+**【2026-12-15】Media report: Expenditure Finance Committee has approved a new API support scheme of about ₹7,000 crore** — According to an ET Pharma analysis published on 15 December, the Expenditure Finance Committee of the Ministry of Finance has approved a new active pharmaceutical ingredient scheme of about ₹7,000 crore (around USD 759 million), larger than the 2020 API PLI, with stronger incentives and more liberal investment and payout conditions, possible coverage of existing plants, and about ₹2,000 crore set aside for R&D and common facilities. The article notes that India's API import dependence on China rose from 67% to 75% over the past decade, and that only 1.3% of the API PLI outlay had been released by March 2026. No official government notification of the scheme has been published yet. — Source: [ET Pharma](https://pharma.economictimes.indiatimes.com/news/pharma-industry/beyond-production-incentives-breaking-the-api-dependence-on-china/136757783)
+
+## Pharma Industry News
+
+**【2026-12-15】Wockhardt commercially launches antibiotic combination Zaynich (cefepime plus zidebactam) in India** — The company announced on 15 December that Zaynich (cefepime 2 g plus zidebactam 1 g) has been launched in India, the first market globally, priced at about 80% below its expected US price and available in more than 100 cities and over 800 public and private tertiary care hospitals; the product is approved in India and the US for complicated urinary tract infections in adults, a US launch with its own commercial team is planned for April 2027, and the company puts peak annual sales potential at USD 1.5-2.0 billion. Cefepime is a cephalosporin, relevant to cephalosporin side-chain and intermediate demand. — Source: [Express Pharma](https://www.expresspharma.in/india-becomes-first-country-of-launch-for-wockhardts-zaynich)
+
+**【2026-12-14】Ichnos Glenmark reports updated Phase 1 data for ISB 2001 in relapsed/refractory multiple myeloma** — An oral presentation at ASH on 12 December (abstract 421) showed an overall response rate of 96.3% (n=27) in the BCMA/T-cell-therapy-naive subgroup of the TRIgnite-1 study, including 100% (n=13) in the every-four-week cohort; MRD negativity was 92% (11/12) among evaluable patients and the effective half-life was about 22 days, supporting fixed-dose four-weekly dosing, with Phase 3 development in second-line and later settings planned with AbbVie. The asset is a trispecific T-cell engager and a biologic, with no direct link to small-molecule APIs. — Source: [Express Pharma](https://www.expresspharma.in/ichnos-glenmark-reports-phase-1-data-of-isb-2001-in-relapsed-refractory-multiple-myeloma/)
+
+**【2026-12-10】Quadria Capital takes a partial exit in the Encube Ethicals listing** — The IPO of Indian topical-formulation CDMO Encube Ethicals was oversubscribed 226 times by qualified institutional buyers and 82 times overall, with shares listing at a 45% premium to the issue price, allowing private equity shareholder Quadria Capital a partial exit; the event reflects capital-market interest in Indian formulation CDMO assets and has no direct link to API procurement. — Source: [Indian Pharma Post](https://www.indianpharmapost.com/news/quadria-capital-secures-partial-exit-in-encube-ethicals-ipo-amid-strong-investor-demand-22617)
+
+## Key Client Updates
+
+**【2026-12-15】AUROBINDO subsidiary CuraTeQ receives positive EMA/CHMP opinion for bevacizumab biosimilar Bevqolva** — Aurobindo Pharma's wholly owned step-down subsidiary CuraTeQ Biologics announced that the Committee for Medicinal Products for Human Use (CHMP) has adopted a positive opinion recommending marketing authorisation for the bevacizumab biosimilar Bevqolva, with a formal European Commission decision expected within three months. The product is already approved and launched in the UK; this is CuraTeQ's fourth biosimilar to receive a positive CHMP opinion and its second monoclonal antibody biosimilar. — Source: [Biosimilar Development (company announcement)](https://www.biosimilardevelopment.com/doc/curateq-biologics-receives-positive-opinion-from-chmp-ema-for-bevqolva-a-bevacizumab-biosimilar-0001)
+
+**【2026-12-15】ALKEM subsidiary Alkem Wellness launches animal health business Alkem Vet** — Alkem Laboratories disclosed to stock exchanges on 15 December that its wholly owned subsidiary Alkem Wellness has set up an animal health business, Alkem Vet, covering livestock, poultry and companion animals and serving veterinarians, farmers, pet owners and distributors; no investment amount, product list or revenue target was disclosed, and this is the company's first entry into India's animal health market. — Source: [ArthaWire (summary of exchange disclosure)](https://arthawire.com/news/alkem-vet-launch-alkem-wellness-enters-animal-health-market)
+
+## Risk Alerts
+
+**New CBIC declaration rule for dual-use chemicals** — Impact on SINOBRIGHT: if the company's India-bound shipments include annexure chemicals such as thionyl chloride or phosphorus oxychloride, documents without a CAS number and IUPAC name can no longer rely on a self-undertaking from 10 January 2027, so product names and customs paperwork should be checked first to avoid assessment queries and port delays.
+
+**New API incentive scheme and rising dependence on China** — Impact on SINOBRIGHT: if the scheme proceeds and opens to existing plants, local supply of the APIs and intermediates on the incentive list will increase, raising price comparison and enquiry-diversion pressure; product-by-product checks on list coverage are needed.
+
+**Clients extending into animal health and biosimilars** — Impact on SINOBRIGHT: the new product lines of these two clients are mainly formulations and biologics; where the company's supplied items are still human-use chemical intermediates, the procuring entity and supplier approval process should be checked for changes arising from the business split.
+
+## SINOBRIGHT Opportunity Notes
+
+**Compliance documents in advance** — SINOBRIGHT angle: provide customers with CAS numbers, IUPAC names and SDS for annexure-listed products before 10 January 2027 and attach them to quotations.
+
+**Cephalosporin combination volume** — SINOBRIGHT angle: for the cefepime side chain and intermediates used in Zaynich, submit CoA and supply assurance packages to Wockhardt and similar combination makers before Q1 2027.
+
+**Register new client business lines** — SINOBRIGHT angle: check the procuring entity and registration requirements of Alkem Vet and CuraTeQ within Q4 2026 and register targetable products.
