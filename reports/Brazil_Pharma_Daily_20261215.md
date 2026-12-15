@@ -1,0 +1,26 @@
+# Diário Farmacêutico Brasil | 2026-12-15
+Câmbio em tempo real 2026-12-15 09:05, 1 USD ≈ R$5,76
+
+> 🎧 **Versão em áudio** (voz masculina em chinês · narração integral) — [🔊 Ouça agora](https://songjen.github.io/india-pharma-report/audio/brazil_daily_20261215.mp3)
+
+<audio controls preload="none" style="width:100%" src="https://songjen.github.io/india-pharma-report/audio/brazil_daily_20261215.mp3"></audio>
+
+## 1. Políticas farmacêuticas do governo
+
+**【2026-12-14】Anvisa aprova novo medicamento para hemofilia A e dois biossimilares, além de ampliar indicações de três fármacos** — A Agência Nacional de Vigilância Sanitária (Anvisa) aprovou em 14/12 o registro do Frehemgo (denecimigue), anticorpo biespecífico de aplicação subcutânea com esquema flexível (semanal, quinzenal ou mensal), indicado para profilaxia de rotina de episódios hemorrágicos em pacientes de todas as faixas etárias com hemofilia A. No mesmo dia, aprovou o Pegfil (pegfilgrastim, para neutropenia induzida por quimioterapia) e o Tyruko (natalizumabe, primeiro biossimilar desse princípio ativo registrado no Brasil, para esclerose múltipla recorrente-remitente). Também autorizou a ampliação de uso de três medicamentos: Enflonsia (clesrovimabe) para prevenção de vírus sincicial respiratório em crianças de até 24 meses, Ebglyss (lebriquizumabe) para dermatite atópica moderada a grave em menores de 2 anos com peso ≥ 15 kg, e Talvey (talquetamabe) para mieloma múltiplo recidivado ou refratário em combinação. Em 30/11, fora aprovado o Hyrnuo (sevabertinib) para câncer de pulmão de não pequenas células HER2-mutado. — Fonte: [Anvisa](https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-aprova-novo-medicamento-para-hemofilia-a)【Base: Resolução 4.844/2026 da Anvisa, DOU】
+
+**【2026-12-14】Anvisa determina apreensão de toxina botulínica falsificada, recolhimento de oxigênio medicinal e apreensão de ácido hialurônico sem registro** — A Anvisa determinou em 14/12 a apreensão de dois lotes falsificados do Letybo 200 UI (toxina botulínica) — HGB25045 e HGA25094, com divergências na fonte e tipo de letra do rótulo, na rolha de borracha e na coloração da tampa —, proibindo distribuição, venda e uso. No mesmo dia, a White Martins realizou recolhimento voluntário de três lotes de Oxigênio Medicinal (25/42, 25/44 e 25/49) por desvio de qualidade nas válvulas dos cilindros, com suspensão de venda, distribuição e uso. A agência determinou ainda a apreensão de todos os lotes fabricados a partir de 01/01/2020 de ácido hialurônico injetável da Instituto Fenix (30 mg de ácido hialurônico + 300 mg de hidroxiapatita de cálcio), produto não regularizado na Anvisa, sem Autorização de Funcionamento de Empresa (AFE). — Fonte: [Anvisa](https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-determina-apreensao-de-toxina-botulinica-falsificada-1)【Base: RE 4.863/2026 e RE 4.847/2026 da Anvisa, DOU】
+
+## 2. Dinâmica da indústria
+
+**【2026-12-14】（atualização）Anvisa deve votar em 16/12 regras mais rígidas para importação e manipulação de insumos de canetas emagrecedoras** — Segundo Valor/Panorama de 14/12, a Anvisa deve votar em 16/12 uma minuta que proíbe o fornecimento de produtos manipulados a clínicas, consultórios e outros estabelecimentos para formação de estoques, aplicação ou revenda, restringe a produção antecipada sem prescrição e a publicidade que estimule a demanda, e exige análise laboratorial de cada lote de insumo importado pelo Instituto Nacional de Controle de Qualidade em Saúde (INCQS) e Certificado de Boas Práticas de Fabricação (BPF) da unidade produtora. O texto está pendente desde maio, quando um pedido de vista o retirou da pauta; o relator, diretor Daniel Meirelles, está de férias sob investigação da Polícia Federal, com a fiscalização supervisionada pelo diretor-presidente Leandro Safatle. Interfarma, Lilly e Sindusfarma defendem a proibição da manipulação; ANME e Conselho Federal de Medicina (CFM) defendem a autonomia médica de prescrever produtos manipulados de origem lícita. (O ponto de acompanhamento de ontem já indicava o marco de 16/12; esta edição acrescenta o teor da minuta e as posições das partes) — Fonte: [Panorama Farmacêutico](https://panoramafarmaceutico.com.br/anvisa-vota-regras-para-manipulacao-de-canetas-emagrecedoras/)【Base: Valor Econômico / minuta da Anvisa / posições de Interfarma-Lilly-Sindusfarma-ANME-CFM】
+
+## 4. Alertas de risco
+
+1. A aprovação concentrada de novos fármacos e biossimilares pela Anvisa acelera a reconfiguração do cenário brasileiro de biológicos e medicamentos para doenças raras, comprimindo o espaço de negociação dos fabricantes locais de biossimilares.
+2. Se as novas regras de manipulação forem aprovadas em 16/12, cada lote de insumo importado exigirá análise do INCQS e certificado BPF, elevando o custo de conformidade das farmácias de manipulação de pequeno e médio porte e podendo empurrar a oferta informal para ainda mais clandestinidade.
+
+## 5. Acompanhamento para amanhã
+
+1. Reunião da Anvisa em 16/12: votação da minuta sobre importação e manipulação de insumos de canetas emagrecedoras (atualização) — atenção à manutenção dos requisitos de análise pelo INCQS e de certificação BPF.
+2. 244ª reunião do Gecex (16/12) — atenção a mudanças na TEC e nas posições HS29/30.
