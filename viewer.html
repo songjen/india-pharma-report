@@ -126,7 +126,7 @@
   <a href="index.html">🏠 返回首页</a>
   <span class="title" id="pageTitle">医药日报</span>
   <div class="spacer"></div>
-  <a href="reports/" target="_blank">📂 reports/</a>
+  <a href="https://github.com/songjen/india-pharma-report/tree/main/reports" target="_blank">📂 reports/</a>
 </div>
 
 <div id="loading" class="loading">⏳ 加载中…</div>
@@ -145,6 +145,7 @@
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script src="assets/viewer-audio.js"></script>
 <script>
 (function () {
   var params = new URLSearchParams(location.search);
@@ -158,7 +159,7 @@
 
   if (!file) {
     errEl.style.display = "block";
-    errEl.innerHTML = "⚠️ 缺少参数：请在链接后加 <code>?file=日报文件名.md</code><br><a href='reports/' style='color:#c00'>前往 reports/ 目录查看全部日报</a>";
+    errEl.innerHTML = "⚠️ 缺少参数：请在链接后加 <code>?file=日报文件名.md</code><br><a href='https://github.com/songjen/india-pharma-report/tree/main/reports' style='color:#c00'>前往 reports/ 目录查看全部日报</a>";
     loadingEl.style.display = "none";
     return;
   }
@@ -242,7 +243,8 @@
 })();
 
 // ===== 耳机/音频链接：点击页内直接播放，不跳转 =====
-function setupAudioLinks() {
+async function setupAudioLinks() {
+  // Bind the player before adding a manifest audio link (including play=1).
   var bar = document.getElementById("audioBar");
   var audio = document.getElementById("aAudio");
   var btn = document.getElementById("aPlay");
@@ -263,7 +265,7 @@ function setupAudioLinks() {
     titleEl.textContent = "🎧 " + name;
   }
   btn.addEventListener("click", function () {
-    if (audio.paused) { audio.play(); } else { audio.pause(); }
+    if (audio.paused) { audio.play().catch(function () { btn.textContent = "▶"; }); } else { audio.pause(); }
   });
   audio.addEventListener("play", function () { btn.textContent = "⏸"; });
   audio.addEventListener("pause", function () { btn.textContent = "▶"; });
@@ -295,8 +297,9 @@ function setupAudioLinks() {
     ev.preventDefault();
     if (audio.src !== a.href) { audio.src = a.href; }
     showBar(a.textContent.replace(/^[^\w\u4e00-\u9fa5]+/, "") || "语音版");
-    audio.play();
+    audio.play().catch(function () { btn.textContent = "▶"; });
   });
+  await window.prepareDailyAudio();
 }
 </script>
 </body>

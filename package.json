@@ -1,0 +1,6 @@
+{
+  "name": "pharma-daily-site",
+  "private": true,
+  "scripts": { "test": "node tests/country-routes.cjs" },
+  "devDependencies": { "playwright": "1.66.0" }
+}
