@@ -1,0 +1,26 @@
+# Diário Farmacêutico Brasil | 2026-12-31
+Cotação em tempo real 2026-12-31 08:42, 1 USD ≈ R$5,69
+
+> 🎧 **Versão em áudio** (voz masculina em chinês · narração integral) — [🔊 Ouça agora](https://songjen.github.io/india-pharma-report/audio/brazil_daily_20261231.mp3)
+
+<audio controls preload="none" style="width:100%" src="https://songjen.github.io/india-pharma-report/audio/brazil_daily_20261231.mp3"></audio>
+
+## 1. Políticas Farmacêuticas Governamentais
+
+**【2026-12-30】ANVISA cria Coordenação do Comércio Digital e reforça rastreamento de venda irregular de medicamentos on-line a partir de 30/12** — A ANVISA alterou seu Regimento Interno pela RDC nº 1.053/2026 (assinada em 28/12, publicada em 29/12 e vigente em 30/12, editada ad referendum). A norma cria a Coordenação do Comércio Digital (Codig), responsável por monitorar ofertas on-line, identificar propaganda irregular e coordenar a retirada ou restrição de anúncios em plataformas, com possibilidade de usar automação, mineração de dados e inteligência artificial e preservar provas digitais. Também são criadas a Gerência de Autorização de Funcionamento (Geafe) e a Assessoria de Inteligência Estratégica em Vigilância Sanitária, os laboratórios de análise são elevados à categoria de gerência-geral (GGLAF) e as coordenações de monitoramento de preços, precificação e sanções da CMED passam a integrar a Secretaria-Executiva. A supervisão da Quarta Diretoria foi transferida em 07/12 para o diretor-presidente Leandro Safatle. Paralelamente, as farmácias de manipulação aguardam definição sobre a suspensão de 270 dias da importação do IFA de tirzepatida (Despacho nº 162/2026, vigente desde 21/12), com cargas pendentes de GLP-1/GIP condicionadas a laudo satisfatório do INCQS. — Fonte: [Sincofarma/SP](https://sincofarmasp.com.br/site/en/noticias/anvisa-cria-area-para-cacar-venda-irregular-na-internet-e-deixa-farmacias-de-manipulacao-a)【Base: RDC nº 1.053/2026 da ANVISA (altera RDC 585/2021); Despacho nº 162/2026; ICTQ】
+
+**【2026-12-30】Jiangxi Tonghe Pharmaceutical Co., Ltd. (江西同和药业股份有限公司) obtém certificado GMP da ANVISA para 6 IFAs após inspeção in loco** — A Jiangxi Tonghe Pharmaceutical Co., Ltd. (300636.SZ) divulgou o comunicado nº 2026-061 informando que foi submetida a inspeção completa de Boas Práticas de Fabricação pela ANVISA entre 12 e 16/10/2026 e recebeu o Certificado de Boas Práticas de Fabricação (CBPF), com conclusão aprovada e validade até 14/12/2028. O escopo abrange seis Insumos Farmacêuticos Ativos (IFAs) químicos: azilsartana medoxomila potássica, dapagliflozina, empagliflozina, fumarato de vonoprazana, mirabegrona e vildagliptina, voltados a terapias cardiovasculares e metabólicas. O certificado habilita a entrada desses insumos no mercado brasileiro e representa novo avanço de fabricantes chineses de IFAs no quadro de exigência obrigatória de BPF no Brasil, em paralelo à ampliação para 18 insumos do certificado da indiana IOL Chemicals em 29/12. — Fonte: [Comunicado oficial via Eastmoney](https://data.eastmoney.com/notices/detail/300636/AN202612301833383164.html)【Base: Comunicado nº 2026-061 da Jiangxi Tonghe Pharmaceutical (divulgação SZSE); CBPF emitido pela ANVISA, válido até 14/12/2028】
+
+## 2. Dinâmica da Indústria Farmacêutica
+
+**【2026-12-29】Mercado brasileiro de cannabis medicinal fecha 2026 em R$ 1,14 bilhão (aprox. US$ 200,5 milhões), alta de 17%** — A quinta edição do Anuário da Cannabis Medicinal 2026, da Kaya Mind, aponta movimentação financeira de R$ 1,14 bilhão (aprox. US$ 200,5 milhões) em 2026, crescimento de 17% sobre o ano anterior. O número de pacientes ultrapassou 1,1 milhão, dos quais 405,8 mil foram atendidos pelo varejo farmacêutico, respondendo as farmácias por 37% dos pacientes. O dado indica expansão do canal farmacêutico mesmo com a pressão sobre o fornecimento importado decorrente do Hemp Ban federal nos Estados Unidos, vigente desde 11/12. — Fonte: [Panorama Farmacêutico](https://panoramafarmaceutico.com.br/mercado-de-cannabis-fecha-2026-com-mais-de-r-1-bi/)【Base: Kaya Mind, Anuário da Cannabis Medicinal 2026, 5ª edição】
+
+## 4. Alertas de Risco
+
+1. A fiscalização de vendas on-line e a criação da Codig elevam o rigor regulatório: a RDC nº 1.053/2026 entrou em vigor ad referendum e se soma à suspensão de 270 dias das importações de IFAs de tirzepatida ainda sem comunicado oficial de orientação, aumentando a incerteza sobre o fluxo de insumos e produtos acabados em farmácias de manipulação e canais digitais.
+2. Fabricantes chineses e indianos de IFAs aceleram a obtenção de CBPF junto à ANVISA: a certificação de seis insumos da Jiangxi Tonghe Pharmaceutical (válida até 14/12/2028) e a ampliação para 18 insumos da IOL Chemicals elevam a intensidade competitiva no fornecimento de IFAs ao Brasil, exigindo dos exportadores chineses sincronia entre certificação GMP e registro sanitário.
+
+## 5. Pontos de Acompanhamento
+
+1. Acompanhar o comunicado oficial da ANVISA sobre a suspensão de 270 dias de importação de IFAs de GLP-1/GIP e os critérios concretos de atuação da Codig sobre anúncios e vendas de farmácias de manipulação.
+2. Acompanhar o resultado da assembleia de credores da Elfa Medicamentos em 05/01/2027 e o impacto do primeiro mês de cobrança de CBS/IBS na distribuição farmacêutica e na reprecificação sob a CMED.
